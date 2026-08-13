@@ -1,4 +1,4 @@
-name: RDP
+name: VOID
 
 on:
   workflow_dispatch:
